@@ -1,0 +1,15 @@
+* text=auto
+
+.gitattributes text eol=lf
+.gitignore text eol=lf
+evaluation/POINTFLOW_LICENSE text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+Makefile text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.cu text eol=lf
+*.cuh text eol=lf
+
+*.png binary
+*.pt binary
