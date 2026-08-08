@@ -1,11 +1,3 @@
-"""
-FlowVAE + ConTiCoM-3D 模型定义
-
-架构:
-- Encoder: PointNetEncoder (复用)
-- Prior Flow: build_latent_flow (复用)
-- Decoder: ConsistencyPoint (实现 ConTiCoM-3D 的 FM+CD 训练)
-"""
 
 import os
 
