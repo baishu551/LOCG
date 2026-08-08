@@ -1,16 +1,3 @@
-"""\
-Consistency-Only Training (z from Encoder) + SWD - Multi-Class ShapeNet DDP
-
-基于单类 SWD 版本修改，适配 13 类 ShapeNet-vol 训练：
-1) 使用 encoder_flow_100000.pt（全类预训练 Encoder+Flow）
-2) 训练 13 类 ShapeNet-vol 类别
-3) 验证阶段：全局评估 + 按类别分组统计（COV、生成分布）
-
-使用命令：
-  torchrun --nproc_per_node=4 train_13class_ddp.py \
-    --dataset_path ./data/shapenet.hdf5 \
-    --pretrained ./logs_flow/FlowTrain_2026_02_15__11_44_38/encoder_flow_100000.pt
-"""
 
 import os
 import argparse
