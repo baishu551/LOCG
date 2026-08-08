@@ -1,16 +1,3 @@
-"""
-点云生成模型标准评估脚本
-
-评估指标 (标准三指标):
-| 指标 | 说明 | 理想值 |
-|------|------|--------|
-| 1-NNA | 1-Nearest Neighbor Accuracy | 接近 50% |
-| MMD-CD | Minimum Matching Distance (CD) | 越低越好 |
-| COV-CD | Coverage (CD) | 越高越好 |
-
-使用方法:
-  python experiments/evaluate.py --ckpt path/to/checkpoint.pt
-"""
 
 import os
 import sys
