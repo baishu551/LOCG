@@ -1,13 +1,3 @@
-"""
-Consistency-Only Training (z from Encoder) + FM/CD/SWD Tracking - FULL FIXED
-
-修复说明：
-1) 包含之前所有的 SWD 追踪修复和分布式 Bug 修复。
-2) [FIXED 1] 将 args 中的 lambda_cd 从 50->500 降低到 0.1->0.3，防止 CD Loss 过大导致模型模式坍塌 (Mode Collapse)。
-3) [FIXED 2] 将 TrainWrapper 中的 t_min 从 0.3 降低到 0.002，强制模型学习 30% 以下噪声时的微小几何拓扑细节（如椅子腿）。
-4) [FIXED 3] 引入了正确的 normalize_point_clouds 函数，并在 validate 函数中修复了归一化错位的问题。
-5) [NEW] Template 几何先验: 从 Stage 1 CD Decoder 迁移 template 到一致性网络。
-"""
 
 import os
 import argparse
